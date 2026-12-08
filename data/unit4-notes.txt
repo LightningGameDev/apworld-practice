@@ -1,0 +1,532 @@
+# Unit 4: Transoceanic Interconnections, c. 1450 to c. 1750
+
+Source: your class textbook, *World History Modern: AP Edition*, Unit 4, pages 189-272. Everything below comes from those pages, written as study notes. Nothing here comes from Freeman-pedia or from my own added research. Where the book differs from what most historians or the College Board say, a note at the end tells you which version to use on Thursday and which in May.
+
+## What changed from the old Unit 4 page
+
+- **Pugachev is back.** The book lists the Pugachev Rebellion as a 4.6 example and a key term, dated 1774. I had removed it as "after 1750". For Thursday it counts.
+- **Sikhism, the Sunni-Shi'a split and the Catholic-Protestant split are in 4.5** (page 238), as examples of religious conflict and blending. I told you they were only Unit 3. That was wrong for your class.
+- **Now in:** Gloucester County Rebellion, the Glorious Revolution, Ivan IV and the Novgorod boyars, Roxelana, Qing massacres (Li Chengdong, Liu Liangzuo), Barbary pirates, Oyo, Santería, Candomblé, polygyny, viceroys and audiencias, the Price Revolution, limited liability, the Black Legend debate.
+- **Now out** (not in the book): Stenka Razin, galleon winds and currents, the Dutch at Batavia as a trading model, and most of the outside documents I'd used.
+
+## Unit at a glance (page 189)
+
+Columbus's 1492 voyage linked the Eastern and Western Hemispheres and started the first truly global trade network.
+
+- **Maritime empires.** Portugal and Spain, then other European states, looked for a sea route to Asia. They built trading-post empires in the Indian Ocean and, almost by accident, reached the Americas.
+- **Global exchanges.** Trans-Atlantic trade linked the Americas, Europe and Africa for the first time. Plantations growing crops for the world market created demand for enslaved Africans. Trans-Pacific trade grew too, and Latin American silver was the main commodity.
+- **Columbian Exchange.** Crops, animals and diseases moved between the hemispheres. Potatoes, corn and tomatoes fed population growth in Europe, while smallpox and measles devastated the Americas.
+- **Continuity.** Regional trade and established Afro-Eurasian states kept flourishing. The Mughal, Ottoman and Qing empires expanded into ethnically diverse states. Peasant and artisan labor intensified as demand for goods and food rose.
+
+**Timeline to memorize**
+
+| Year | Event |
+| --- | --- |
+| 1492 | Columbus sails from Europe to the Americas |
+| 1494 | Treaty of Tordesillas splits new lands between Spain and Portugal |
+| 1498 | Vasco da Gama reaches India |
+| 1509 | Portuguese win the Battle of Diu |
+| 1521 | Cortés conquers the Aztec Empire, already weakened by smallpox |
+| 1526 | Mughal Empire founded in India |
+| 1572 | Spain completes its conquest of the Inca |
+| 1588 | England defeats the Spanish Armada |
+| 1600 | Tokugawa Shogunate begins (the book's date) |
+| 1602 | Dutch East India Company founded (a joint-stock company) |
+| 1607 | Jamestown founded |
+| 1624 | Ana Nzinga becomes ruler of Ndongo |
+| 1644 | Qing Dynasty begins (it lasts to 1912) |
+| 1648-1653 | The Fronde in France |
+| 1675-1678 | Metacom's War |
+| 1680 | Pueblo Revolt |
+| 1688 | Glorious Revolution |
+| 1697 | Peter the Great visits Western Europe to study its technology |
+
+## 4.1 Technological Innovations (pp. 191-198)
+
+**Big question:** How did contact between cultures spread technology and change trade and travel?
+
+**The tools and who they came from.** Europeans borrowed most of their sea technology from other cultures, then combined it with their own:
+
+| Technology | Where it came from | What it did |
+| --- | --- | --- |
+| Magnetic compass | China (first used for fortune telling); used by Chinese and European sailors by the 1100s | Steering in the right direction, even without sun or stars |
+| Astrolabe | Improved by Muslim navigators in the 1100s | Showed how far north or south of the equator a ship was |
+| Lateen sail | Triangular sail of Arab and Indian Ocean sailors | Caught wind from either side, so ships no longer had to sail with the wind. With a square sail, it let ships cross open oceans |
+| Rudder (new type) | China | Better steering |
+| Astronomical charts | Babylonia and Mesopotamia (2nd millennium BCE), Chinese astronomers (5th century BCE), classical Greeks; telescopes used from 1609 | Maps of the stars to find your position, especially before the compass |
+| Cartography | Mapmaking, plus records of winds, currents and tides | Safer routes. Newton's gravitation explained tides, so sailors could predict shallow water |
+
+**Three ship types (page 194 chart)**
+
+| Ship | Size and sails | Use | Main users |
+| --- | --- | --- | --- |
+| Carrack | 150 ft; square and lateen sails, 3-4 masts | Trade | Portugal |
+| Caravel | 75 ft; lateen sails, 2-3 masts | Long voyages at great speed; survived storms | Portugal and Spain |
+| Fluyt | 80 ft; square sails, 2-3 masts | Trade (cargo) | Dutch |
+
+**Why Europeans went to sea**
+- **Population pressure.** Europe's population was growing, and not everyone could find work or food.
+- **Primogeniture laws.** The eldest son inherited the whole estate, so younger sons had to look for land elsewhere.
+- **Religion.** In the early 1600s, religious minorities looked for places that would tolerate them.
+- **Adventure and glory.**
+- **Rivalry.** In the 1500s Europeans in the Indian Ocean competed with Middle Eastern traders based in Oman. The Portuguese built forts in Oman, and the Omanis repeatedly drove them out (the **Omani-European rivalry**). Rivalry was also one reason Columbus looked for a new route to India.
+
+**Results**
+- Europeans became go-betweens: sugar, tobacco and rum from the Americas; enslaved people from Africa; silk, spices and rhubarb from Asia.
+- Spain, Portugal, Great Britain, France and Holland became **maritime empires**, meaning empires based on sea travel.
+- In Southeast Asia, Europeans mostly traded with women, who ran the markets and money-changing.
+- **Al-Andalus** (Muslim Spain) was a route by which Islamic ideas reached Europe. **Prince Henry the Navigator** of Portugal never sailed far himself, but he paid for voyages down Africa's Atlantic coast.
+- Chinese **gunpowder** helped Europeans conquer abroad. Pirates used it too, such as the Dutch "Sea Beggars".
+- Islam spread in North Africa and along Africa's east coast through Muslim merchants.
+- About the only part of Afro-Eurasia left out of the trade boom was Polynesia, which was too far from the routes.
+- Russia's Peter the Great visited Western Europe in 1697 to study military and naval technology, then hired German and other technicians.
+
+**Key terms:** primogeniture laws, Omani-European rivalry, cartography, astronomical chart, maritime empires.
+
+## 4.2 Exploration: Causes and Events (pp. 199-208)
+
+**Big question:** What caused state-sponsored exploration, and what were its effects?
+
+**Causes**
+- **Economic.** Italian port cities controlled European trade with Asia and set the prices. That pushed Spain and Portugal, and later France, England and the Netherlands, to find new routes. Explorers also hoped to find gold and silver.
+- **Religious.** Many Europeans saw converting others to Christianity as a duty.
+- **Political.** Rival states raced to claim land before another power did.
+- **Technology.** Better ships and navigation made the voyages possible.
+
+**Role of the state.** Voyages were too expensive for explorers or most merchants, so governments paid for them. Conquests brought states wealth through taxes, new trade and, above all, silver. Because religion was tied to government, spreading it was another reason for states to get involved.
+
+**Mercantilism** (pages 200 and 224). In the 1600s a country's wealth was measured by how much gold and silver it held. So states tried to sell as many goods as possible to other countries and buy as few as possible. This required heavy government involvement: high tariffs, and colonies that supplied the home country.
+
+**Portugal led the way**
+- Portugal was small and boxed in by the Spanish kingdoms, so it could only expand overseas.
+- **Prince Henry the Navigator** (1394-1460) sponsored voyages looking for an all-water route east and for African gold. Under him, Portugal began bringing enslaved Africans by sea instead of overland.
+- **Bartholomew Diaz** sailed around the Cape of Good Hope in 1488, then turned back because his crew might mutiny.
+- **Vasco da Gama** reached India in 1498 and claimed land for Portugal.
+- **Afonso de Albuquerque** was a ruthless admiral. He beat Arab traders and set up a post at Malacca, and governed Portuguese India from 1509 to 1515.
+- Portuguese traders reached China in 1514. They had already won the coasts of Africa and India, including a 1509 victory at **Diu** over a Turkish-Egyptian-Venetian fleet.
+- Missionaries followed: Franciscans and Dominicans, then Jesuits such as **Matteo Ricci** (arrived 1582). The Jesuits impressed the Chinese court with their science but won few converts among the scholar-gentry.
+
+**Trading post empire.** Portugal built forts at **Hormuz** (1507), **Goa** (1510) and **Malacca** (1511). The aim was a **monopoly** (complete control of a market) over the spice trade: every ship sailing between Malacca and Hormuz needed a Portuguese license or permit. The empire was a chain of small outposts, not large territories.
+
+**Why Portugal weakened.** It was small and short of workers and ships. Many merchants ignored the government and traded on their own, and officials were corrupt. In the 1600s the Dutch and English pushed in. The Dutch took Malacca and built a fort at Batavia on Java (1620), and the English focused on India. In Japan, Portuguese traders arrived in the early 1500s and missionaries in 1549, until Japan banned Catholicism in the 1600s.
+
+**Spain in the Philippines.** **Ferdinand Magellan's** fleet, sponsored by the Spanish government, made the first trip around the world. Magellan himself died in the Philippines. Spain claimed the islands in 1521 and returned in 1565 to conquer them against fierce Filipino resistance. **Manila** became a Spanish trading center full of Chinese merchants, and many Filipinos became Christian.
+
+**Silver across the Pacific**
+- Early Spanish voyages found little of value. Interest revived when Spain met the **Aztecs** and **Incas**, who had gold and silver.
+- Europeans also saw they could get rich from plantations of sugar and tobacco worked by enslaved Native Americans, and later enslaved Africans.
+- **China** was the big buyer of silver. Heavily armed Spanish ships called **galleons** carried silver from Mexico across the Pacific to **Manila**, where it was traded for silk, spices and even gold.
+- China's government began using silver as its main currency. By the early 1600s silver was a dominant force in the global economy.
+- Spain's gold and silver imports peaked in 1581-1600 (about 24 million pesos) and then fell (chart, page 202).
+
+**Spain's rivals in North America** all hunted for a **northwest passage** to Asia:
+- **France.** Jacques Cartier sailed the St. Lawrence River in 1535 and claimed Canada. Samuel de Champlain explored from 1609 to 1616. The French founded Quebec in 1608 as a town and trading post. They traded for furs and sent priests to convert Native Americans, and La Salle claimed the Mississippi valley for France in the 1680s. The French rarely settled permanently, which kept relations with Native Americans better. By 1754, New France had only about 70,000 Europeans, compared with a million in the English colonies.
+- **England.** John Cabot (1497) claimed land from Newfoundland to Chesapeake Bay. English "sea dogs" (pirates) raided Spanish ships. In 1588 England beat the Spanish Armada and became a major naval power. In 1607 England founded Jamestown in Virginia, its first successful colony. The first colonies in what is now the US were Spanish, in Florida and New Mexico.
+- **Netherlands.** Henry Hudson (1609) sailed up the Hudson River without finding a passage. The Dutch then founded **New Amsterdam** (later New York City) on Manhattan, and it became a hub of Dutch trade: furs from the north, tobacco from Virginia, manufactured goods from the Netherlands.
+
+**Comparing voyages (page 204 chart)**
+
+| Explorer | Sponsor | Purpose | Impact |
+| --- | --- | --- | --- |
+| Zheng He | China | Open trade with India, Arabia and Africa; spread Chinese culture | China chose to stop exploring |
+| John Cabot | England | Reach Asia by sailing west | Claimed Canada; found a shorter, more northerly Atlantic route |
+| Vasco da Gama | Portugal | Sea route from Europe to India and China | Expanded trade and cultural exchange between India and Europe |
+| Columbus | Spain | Reach India and China by sailing west | Spain led the colonization of the Americas |
+| Magellan | Spain | Show Asia could be reached by sailing west | Linked the Americas and Asia across the Pacific |
+
+**Key terms:** mercantilism, trading post empire, Manila, Prince Henry the Navigator, galleons, Christopher Columbus, Bartholomew Diaz, Vasco da Gama, Ferdinand Magellan, northwest passage, Jacques Cartier, Samuel de Champlain, John Cabot, Henry Hudson, Quebec, New France, Jamestown, New Amsterdam.
+
+## 4.3 Columbian Exchange (pp. 209-217)
+
+**Big question:** What caused the Columbian Exchange, and how did it affect both hemispheres?
+
+**Definition.** After Columbus, the two hemispheres shared diseases, foods and animals. The name honors Columbus's role in creating the link. It also changed the global economy: Spain's American silver caused **inflation** in Spain, which helped bring the Spanish Empire down.
+
+**Disease, the biggest killer**
+- The hemispheres had been isolated, so Native Americans had **no immunity** to European germs.
+- Horses, gunpowder and metal weapons helped the conquest, but disease caused most of the deaths.
+- Conquistadors such as Cortés and Pizarro brought **smallpox**, which spreads by breathing. Measles, influenza and malaria followed, carried along with insects and rats.
+- The Indigenous population fell by more than 50% from disease alone in under a century, and some areas lost up to 90%. It was one of the worst population disasters in history.
+
+**Animals and foods**
+- To the Americas: pigs, cattle, wheat and grapes. Mesoamericans had eaten very little meat before.
+- The **horse** changed life for Plains peoples. Hunting buffalo on horseback gave them surplus food and more time for art and religion, but it also raised competition and warfare between groups: whoever had the most horses had the most power.
+- To Europe: **maize** (corn), potatoes, tomatoes, beans, peppers and **cacao**. Potatoes became so common they seemed native, as in Ireland. These crops caused huge population growth in Europe in the 1500s and 1600s.
+
+**Cash crops and forced labor**
+- Africans brought **okra** and **rice**, and the knowledge to cook them, to the Americas.
+- **Africa's population still grew** in the 1500s and 1600s, despite the slave trade, because of new foods such as manioc.
+- **The lure of sugar.** Spain profited from silver, but Portugal turned to farming. Brazil was ideal for **sugarcane**, but disease had killed most of the Indigenous population and many forced workers escaped into the jungle. So the Portuguese imported enslaved Africans, especially from the **Kongo** and the Swahili coast.
+- **Slavery.** Sugar's profits drove the **transatlantic slave trade**. Over 90% of enslaved Africans went to the Caribbean and South America, and only about 6% to British North America. In Brazil, people of African descent became the majority. Until the mid-1800s more Africans than Europeans crossed to the Americas.
+- **Engenhos** ("engines" in Portuguese) were sugar plantations. Their conditions were so deadly that owners lost 5-10% of their workers every year.
+- A **cash crop** is grown to sell, not to eat. The Spanish copied Portugal's sugar and tobacco plantations in the Caribbean, and soon sugar passed silver as the empires' main moneymaker.
+
+**African culture in the Americas**
+- **African Diaspora** means the spread of Africans out of Africa.
+- **Language.** Captives from many groups shared no language, so most lost their own within a generation. They mixed European and West African languages into **creole** languages. Creoles dominate the Caribbean, where enslaved people were most concentrated; in the US, Gullah (Geechee) survives on the South Carolina and Georgia coast.
+- **Music.** Syncopated rhythms and drumming later shaped gospel, blues, jazz and other styles. Spirituals blended Christian music with African traditions, and the banjo came from West African instruments. Songs helped people endure work and pass messages, for example when planning an escape.
+- **Food.** Gumbo has African roots.
+
+**The exchange in both directions (pages 213-214)**
+
+| Type | East to West (to the Americas) | West to East (to Afro-Eurasia) |
+| --- | --- | --- |
+| Crops | Sugar, wheat, barley, okra, rice, oranges, grapes, lettuce, coffee | Potatoes, maize, manioc, tobacco, cacao, peanuts |
+| Animals | Horses, oxen, pigs, cattle, sheep, goats, chickens; also mosquitoes and rats | Turkeys, llamas, alpacas, guinea pigs |
+| Diseases | Smallpox, measles, typhus, bubonic plague, influenza | Syphilis |
+| People | Europeans and Africans | Native Americans |
+| Technology and ideas | Alphabetic writing, firearms | Rubber, quinine (treated malaria) |
+| Effects | Deforestation, soil depletion, overgrazing and erosion; millions of Native deaths; chattel slavery; racial hierarchies | Better nutrition, population growth, more wealth; more health risks |
+
+**Environment.** Europeans farmed land harder than Native Americans had: they cleared forests and planted the same fields year after year, causing deforestation and soil depletion. Their denser towns strained water supplies and concentrated pollution.
+
+**Key terms:** smallpox, horse, conquistadores, maize, cacao, okra, rice, sugarcane, creole, gumbo, Columbian Exchange, transatlantic slave trade, engenhos, cash crop, African Diaspora.
+
+## 4.4 Maritime Empires Are Established (pp. 218-231)
+
+**Big question:** How did European states build their empires from 1450 to 1750, and what economic and labor systems fueled them?
+
+**Two new labor systems**
+- **Indentured servitude.** A person worked for a set number of years in exchange for the trip to the colony.
+- **Chattel slavery.** People were property, to be bought and sold.
+
+**Trading posts in Africa**
+- European trading posts were set up with local rulers' cooperation. Some rulers sold enslaved people for gunpowder and cannons, which gave them a military edge over their neighbors.
+- **Dahomey** grew stronger by raiding villages and selling the captives to Europeans.
+- Trade also helped the **Asante Empire** and the **Kingdom of the Kongo** grow. In Kongo and Benin, artwork shows both European and African influence: Benin sculptors carved Europeans as early as the 1500s.
+- **East Africa.** In 1498 Vasco da Gama attacked the Swahili city-states. Portugal seized trade in Kilwa and Mombasa with armed ships and forts, and the region fell into decline.
+
+**Asia restricts contact**
+- **Japan** first tolerated Portuguese and Dutch traders and missionaries. Thousands converted, and some Christians destroyed Buddhist shrines. Japan banned Christian worship in 1587. By the 1630s it had expelled nearly all foreigners, banned most foreign books and forbidden Japanese to travel abroad. A few Dutch merchants were allowed on an island in Nagasaki harbor, and some trade with China continued through regional lords. This partial isolation lasted more than two centuries.
+- **China (Ming).** After Zheng He's voyages, the Ming banned private foreign trade, destroyed dockyards, limited ship size and rebuilt the Great Wall. The aim was to undo Mongol influence and restore Confucian ways. Most of these limits were later reversed.
+
+**European rivalries**
+- **Posts in India:** Britain's East India Company (trading with the Mughals in the 1600s), Portugal at Goa, France at Pondicherry.
+- **British in India.** At first the East India Company held only small coastal forts for trade, held back by Mughal power. Then it played Hindus against Muslims, signed treaties with local rulers and used **sepoys** (European-trained Indian soldiers) to push inland.
+- Britain's victory in the Seven Years' War (1763) drove the French out of India and Canada. Its North American part was the French and Indian War.
+- The British also set up posts in West Africa, where the Asante limited them. Each post was a node in a global network.
+
+**Conquest in the Americas**
+- The **Aztec** and **Inca** empires each had 10-15 million people before contact, then collapsed under disease and Spanish attack.
+- **Mexico.** With help from peoples the Aztecs had conquered, Cortés overthrew the Aztecs by 1521. Spain founded **New Spain**, melted the Aztec treasure into gold, and built **Mexico City** on the ruins of Tenochtitlán.
+- **Peru.** Francisco **Pizarro** captured the Inca ruler **Atahualpa**, took a room full of gold as ransom, then killed him anyway in 1533. Spain finished conquering the Inca by 1572.
+- **Treaty of Tordesillas** (1494). Spain and Portugal split the Americas along a line through eastern South America. Portugal got the east, which is why **Brazil** is Portuguese; Spain got the rest.
+- Spain founded **St. Augustine**, Florida, in 1565, the oldest continuous settlement in the US. It could not control all of North America because the French, British and Dutch made claims there too.
+- **France vs. Britain.** The British allied with the **Iroquois**, who had fought the French for decades. Later the Iroquois switched and made the Great Peace of Montreal with France in 1701.
+
+**Continuity and change in Indian Ocean trade**
+- **Continuity.** Merchants kept paying taxes and fees to whoever controlled the ports and sea lanes, and kept trading through religious and ethnic networks. They traditionally didn't use force, and if fees got too high they moved elsewhere.
+- **Change.** The Portuguese arrived with a stronger navy, religious zeal and armed trading posts. At the Battle of Diu (1509) they beat the combined forces of Gujarat, the Mamluks of Egypt and the Zamorin of Calicut, who were backed by Venice.
+
+**Spanish labor systems**
+- **Encomienda** (early 1500s). **Encomenderos** (Spanish landowners) forced Indigenous people to work in exchange for food and shelter, much as European lords used serfs. This coercive labor system was notoriously brutal. Columbus had already taken enslaved Taínos from **Hispaniola** to Spain.
+- **Hacienda system.** The crown gave land to conquistadores, who built large farms growing wheat, fruit, vegetables and sugar with coerced labor. Most conquistadores were men, and many had children with Native women, which made Spanish colonies unlike British ones.
+- **Silver.** Silver finds in Mexico and Peru saved Spain's fortunes. Mercury separated silver from ore, which made mining more profitable. By the late 1500s **Zacatecas** (Mexico) and **Potosí** (in the Andes) were huge mining centers.
+- **Mit'a system.** The Inca mit'a was a labor duty in which young men worked on public projects. The Spanish turned it into **coerced labor**: villages had to send a share of their men to work the dangerous mines for tiny wages.
+- **Silver and mercantilism.** Silver made Spanish prospectors rich and strengthened the economy. Under mercantilism, Spain's colonies existed mainly to supply gold and silver, and the country aimed to export more than it imported. A share of the silver went straight to the Spanish crown, which spent it on the military and foreign trade.
+
+**Types of labor (page 224 chart)**
+
+| Laborer | Where | Work | Freedom |
+| --- | --- | --- | --- |
+| Enslaved | Americas, Africa | Domestic and farm work | Property; few or no rights |
+| Serf | Europe, Asia | Subsistence farming; most of the crop went to the lord | Tied to the land; little legal protection |
+| Indentured servant | All regions | Domestic and field work | Employer paid the passage; unpaid work for up to 7 years |
+| Free peasant | Europe, Asia | Farming, crafts | Own land or business; paid taxes to the lord and tithes to the church |
+| Nomad | Europe, Asia, Africa | Herding, animal breeding | No permanent land; free to move |
+| Guild member | Europe | Skilled crafts; guilds set quality and prices | Started as an apprentice and could later work independently |
+
+**Why enslaved Africans? (cause and effect)**
+- Land was plentiful but labor was scarce.
+- Europeans first forced Indigenous people to work, but disease killed many. Survivors often escaped, because they knew the land, had people to protect them and could blend in.
+- In North America, European **indentured servants** (mostly growing tobacco) worked only about 7 years, struggled with the climate and then became free laborers.
+- So planters turned to enslaved Africans.
+- **Continuity.** Slavery already existed in Africa: women were enslaved as household workers, and owning enslaved people showed wealth and power. Arab merchants had bought enslaved people on the Swahili Coast from 600 to 1450. But the Atlantic trade did the most damage to African societies.
+- **Change.** Portugal reached the Kongo in the late 1400s and at first took enslaved Africans to Europe as household servants.
+
+**Capture and transport**
+- Capture was always violent. Coastal African leaders raided neighbors for captives, and sometimes sold prisoners of war, servants or criminals.
+- **King Afonso of Kongo** at first allowed slave trading, but he did not want Kongo emptied or his elite enslaved. His authority suffered because his subjects traded captives for European goods without him; before the Europeans came, he had controlled all trade.
+- Captives were held in **barracoons** ("slave castles"). Ghana preserves these "Points of No Return", and the House of Slaves on Gorée Island in Senegal is another.
+- The **Middle Passage** was the middle part of the journey: about six weeks across the Atlantic, crammed below deck with little food or water. Up to half a ship's captives could die, and overall 10-15% of all captives died before reaching the Americas. Many tried to rebel at sea, but most revolts were crushed.
+
+**Where enslaved Africans went:** Portuguese colonies 39%, British West Indies 18%, Spanish colonies 18%, French colonies 14%, British mainland colonies 6%, Dutch West Indies 2%, other 3%.
+
+**Effects on Africa and the Americas**
+- **Africa.** A century-long population decline in the regions that lost people.
+- **Status.** People moved from free to enslaved, which created class divisions that last today.
+- **Families.** They were split up, and more men than women were taken, so **polygyny** (having more than one wife) became more common.
+- **Chattel slavery** treated people as goods, so supply and demand, not kinship, decided who lived together.
+- **Culture.** African peoples shaped the language and culture of every society they were brought to, and mixing created new groups such as **mestizos** and **mulattos**.
+
+**The Indian Ocean slave trade.** Enslaved East Africans were sold overland or by sea to North Africa, the Middle East, India and islands such as Madagascar. This trade peaked in the 1700s and 1800s. Their lives differed from those of Atlantic captives:
+- They more often worked in ports, shipping and households, or as sailors and even soldiers.
+- They lived in towns, could form communities and worked beside free laborers.
+- In Islamic communities they had some rights, such as the right to marry.
+- African words, music and customs remain in Oman, India and elsewhere.
+
+**Key terms:** Asante Empire, Kingdom of the Kongo, Ming Dynasty, Aztec Empire, Inca Empire, New Spain, Mexico City, Francisco Pizarro, Atahualpa, Treaty of Tordesillas, Hispaniola, conquistadores, silver, mercantilism, colonies, indentured servitude, chattel slavery, encomienda, encomenderos, coercive labor system, hacienda system, mit'a system, Middle Passage.
+
+**Bartolomé de Las Casas (page 231).** A Spanish friar (about 1484-1566) who wrote eyewitness accounts of Spanish cruelty, including *A Brief Account of the Destruction of the Indies* (published 1552). His reports helped pass the **New Laws of 1542**, which outlawed enslaving Indigenous people and tried to abolish the encomienda. His audience was the Spanish king and officials, and his purpose was reform. A rival European power writing the same things would more likely want to make Spain look bad.
+
+## 4.5 Maritime Empires Are Maintained and Developed (pp. 232-242)
+
+**Big question:** What economic strategies did maritime empires use to grow their power, and how did the empires affect politics, economics, religion and culture?
+
+**The big shift.** Commerce moved from small local trade, mostly barter, to large international trade paid in gold and silver. New economic models such as **joint-stock companies** paid for it, and silver, sugar and slavery were the keys to these mercantilist empires. The Dutch East India Company's 1602 charter let any resident of the Netherlands invest as much or as little as he chose.
+
+**Economic strategies**
+- **Mercantilism.** A nation's wealth was its gold and silver, so it should sell as much as possible abroad and buy as little as possible.
+- **Capital.** Wealth available to produce more wealth. It grew as entrepreneurs entered long-distance trade, and it flowed on to laborers, who could become consumers and even investors. Lending at high interest became common despite Church restrictions.
+
+**Commercial Revolution.** The shift to a trade-based economy using gold and silver. It had four causes:
+1. European overseas colonies
+2. New ocean trade routes
+3. Population growth
+4. Inflation, caused partly by population pressure and partly by the flood of gold and silver
+
+The steep inflation of the 1500s and early 1600s is called the **Price Revolution**.
+
+**Joint-stock companies**
+- Investors buy shares and split both the profits and the risks.
+- **Limited liability** means an investor can lose only what he put in, not pay the company's other debts. That made investing safer.
+- Europe's growing middle class had money to invest, and to spend on imported luxuries.
+- The English **East India Company** was founded in 1600 and the **Dutch East India Company** in 1602. In Spain and Portugal, the government itself did most of the investing, through grants to explorers.
+- Joint-stock companies drove empire-building, because they let voyages and colonies go ahead with limited risk to investors.
+
+**Dutch finance**
+- The Dutch were Europe's commercial middlemen, with routes to Latin America, North America, South Africa and Indonesia, and faster, lighter ships.
+- The Dutch East India Company made huge profits in the Spice Islands and Southeast Asia.
+- Amsterdam had a stock exchange by 1602, and the Bank of Amsterdam traded currencies internationally by 1609. The Dutch had Europe's highest standard of living.
+- **Bubbles.** In the early 1700s France and England were hit by "financial bubbles": share prices soared on promises of sure profits, then crashed, bankrupting many.
+
+**Triangular trade**
+1. European manufactured goods, such as firearms, went to West Africa.
+2. Enslaved Africans went to the Americas.
+3. Sugar or tobacco went back to Europe.
+
+Sugar was the most profitable American product. By the 1700s Caribbean sugar and rum were building fortunes in Britain, and to a lesser extent in France and the Netherlands.
+
+**Indian Ocean rivalries.** The Portuguese defeated a Muslim-Venetian fleet in 1509 but lost a land battle to Morocco in 1578. Morocco, short of money, then attacked the Songhai Empire despite the ban on Muslims fighting Muslims. In 1590, near Gao, Moroccan firearms beat a larger Songhai army, and the empire collapsed.
+
+**Change and continuity in trade networks**
+- **Change.** American silver flowed to Asia in exchange for silks, porcelain and steel, and Asian goods sold well in Atlantic markets.
+- **Monopolies.** Rulers granted merchants, usually through a joint-stock company, or the government itself the sole right to trade a good. Example: Spain's tobacco monopoly, first at home and then in its colonies, brought in about a third of Spain's revenue.
+- **Continuity.** Regional markets in Afro-Eurasia kept thriving and grew with better shipping: wool and linen from Western Europe, cotton from India, silk from China.
+
+**Effects of the Atlantic slave trade on Africa**
+- **Political.** It weakened West African kingdoms such as **Kongo**. Raiding kingdoms such as **Dahomey** and the **Oyo** grew rich selling captives for guns, then used the guns against neighbors who had none, so warfare became more common and bloodier.
+- **Economic.** Raiding states came to depend on European goods and were slow to develop their own industries. This set the stage for European conquest in the late 1800s.
+- **Gender.** Ghana and Benin were hit hardest. More than two-thirds of captives were male, so polygyny increased and women took on traditionally male work.
+- **New foods.** Maize, peanuts and manioc from the Americas improved diets and eventually helped Africa's population grow.
+
+**Indigenous peoples under Spain and Portugal.** Earlier land empires (Romans, Muslims, Mongols) had either left local traditions alone or blended their own into them. Spain and Portugal instead wiped out most Indigenous social structures and much of their culture within a century, and nearly emptied the Americas of people.
+- **Viceroys** ruled the colonies for the Spanish crown.
+- **Audiencias** were royal courts where settlers could appeal a viceroy's decision. They kept viceroys from acting independently.
+- Slow communication meant the crown could not tightly control New Spain.
+- **Culture.** Cortés had native books burned as unholy, so few Nahuatl (Aztec) accounts survive and most sources come from biased Spanish writers. The **Florentine Codex**, begun by the priest Bernardino de Sahagún in 1545, is considered reliable.
+- Spanish and Portuguese became the main languages of Latin America, though Indigenous languages survive in places such as Guatemala and the Mexican highlands.
+- By 1750, **creoles** (people of Spanish descent born in the Americas) dominated New Spain politically and were starting to want independence.
+
+**Belief systems**
+- **Syncretism** means blending religious beliefs and practices. Africans combined Catholic Christianity with West African drumming, dancing and belief in spirits that could act through a person:
+  - **Santería** ("the way of the saints") grew in Cuba and then spread through Latin America and to North America.
+  - **Vodun** ("spirit" or "deity") came from enslaved people of Dahomey, Kongo and the Yoruba in Saint-Domingue (Haiti).
+  - **Candomblé** ("dance to honor the gods") blended Yoruba, Fon and Bantu beliefs in Brazil.
+  - In the US, the African American church blended Christianity with African spiritual traditions.
+- **Islam.** About 1 in 10 enslaved Africans was Muslim, making them the first significant Muslim presence in the Americas.
+- **Latin America.** Dominican, Jesuit and Franciscan missionaries converted most of Latin America to Catholicism. Catholic saints' days that fell on Indigenous holy days became especially popular. The **Virgin of Guadalupe**, a dark-skinned image of Mary revered in Mexico for miracles, became patron saint of New Spain.
+- **Afro-Eurasia.** Sufism, with its focus on personal salvation, helped spread Islam and may have influenced **Sikhism**, which blended Muslim and Hindu beliefs. The Mughal ruler **Akbar** tried to calm Muslim-Hindu conflict.
+- **Conflict.** The Sunni-Shi'a split worsened wars between the Ottoman and Safavid empires. The Catholic-Protestant split, and conflict between official churches such as the Anglican Church and other Protestant groups, drove settlers to North America looking for freedom of worship.
+
+**Key terms:** capital, Commercial Revolution, Price Revolution, joint-stock companies, limited liability, East India Company, Dutch East India Company, triangular trade, monopoly, syncretism, polygyny, creoles, Santería, Vodun, Candomblé, Virgin of Guadalupe, viceroys, audiencias, Dahomey, Oyo.
+
+**Source skill (page 241).** Pictorial manuscripts such as the Florentine Codex and the Codex Tepetlaoztoc show the conquest from the Aztec side. A picture can make a claim just like a text can: the Codex Tepetlaoztoc image of a Spaniard attacking a kneeling Native man claims that the Spanish treated Indigenous people cruelly.
+
+## 4.6 Internal and External Challenges to State Power (pp. 243-250)
+
+**Big question:** How did growing state power cause challenges from inside and outside?
+
+**Rule for every example.** As empires grew, groups pushed back. Some revolts happened at the empire's home (internal), some in its colonies (internal to the colonies), and some came from rival powers (external).
+
+**The book's summary table (page 247)**
+
+| State | Challenge | Type |
+| --- | --- | --- |
+| Portugal | Dutch and English pushed Portugal out of South Asia | External |
+| Portugal | Rebellion in Ndongo, allied with the Dutch (Ana Nzinga) | External |
+| France | The Fronde: civil disturbances against royal power | Internal |
+| Russia | Cossack rebellion | Internal |
+| Russia | Pugachev Rebellion | Internal |
+| South Asia (Mughals) | Hindu Marathas ended Mughal rule | Internal |
+| Spanish Empire | Pueblo and Apache rebelled in present-day New Mexico (Pueblo Revolt) | Internal to the colonies |
+| British Empire | Maroon wars | Internal to the colonies |
+| British Empire | Gloucester County Rebellion | Internal to the colonies |
+| British Empire | Metacom's War | Internal to the colonies |
+| British Empire | Glorious Revolution | Internal |
+
+**France: the Fronde (1648-1653).** A series of civil disturbances that tried to limit the king's growing power. It failed. In 4.7 the book adds that this failed uprising convinced **Louis XIV** that he had to keep power away from the nobles.
+
+**Ndongo and Matamba: Ana Nzinga**
+1. By the 1600s the Dutch and English had pushed Portugal out of South Asia, so Portugal turned to Africa, where it had raided for slaves since the 1400s.
+2. In **1624 Ana Nzinga** became ruler of **Ndongo** (present-day Angola). Ndongo faced Portuguese slave raids and attacks from other African peoples.
+3. She allied with Portugal for protection and an end to the raids. She was baptized a Christian, with the Portuguese governor as her godfather.
+4. The alliance broke down. Nzinga and her people moved west and took over **Matamba**.
+5. She stirred up a rebellion in Ndongo, allied with the **Dutch**, and offered freedom in Matamba to enslaved Africans.
+6. She ruled for decades and made Matamba economically strong.
+
+**Russia: serfs, Cossacks and Pugachev**
+- **Pressure from inside.** Russia's challenges came from within, unlike Portugal's.
+- **Serfs.** Western Europe's serfs were better off by the 1300s (England's Elizabeth I freed the last ones in 1574), but Russia's were not. Wars in the 1300s and 1400s weakened the central government and strengthened the nobles. As demand for grain rose, nobles worked serfs harder, and heavy tribute and taxes (first to the Mongols, then to Russian princes) drove peasants into debt and serfdom.
+- **The law of 1649.** It tied Russian serfs to the land where they were born. Landlords could buy, sell and punish them.
+- **Mirs** were village communes that controlled even the small landholders. Serfdom helped the government (control) and landowners (free labor). Serfs were practically enslaved and were sold along with the land. As Russia expanded west to the Baltic and east to Siberia, serfdom spread too.
+- **Cossacks** were peasants, many of them runaway serfs, and skilled fighters living on the steppes near the Black Sea. They often clashed with the tsars, but were also hired to fight Swedish, Tatar and Ottoman forces and were key to Russia's expansion to the Urals and Siberia. (Practice-question angle: Ivan IV used them because of their warrior tradition.)
+- **Pugachev Rebellion.** In **1774** the Cossack **Yemelyan Pugachev** led a peasant revolt against **Catherine the Great**, who had given nobles more power over serfs in return for their loyalty. He falsely claimed to be Peter III, Catherine's murdered husband, and gathered peasants, Cossacks and other ethnic groups. For a time they held land between the Volga River and the Urals, but within a year he was captured and executed. **Result:** Catherine increased her oppression of the peasants in return for the nobles' support.
+
+**South Asia: the Marathas.** The **Mughals** controlled most of India and Pakistan in the 1500s and 1600s, centralized government and spread Persian art and Islam, but most people stayed **Hindu**. The **Marathas**, a Hindu warrior group, fought the Mughals in battles from **1680 to 1707** and created the Hindu **Maratha Empire**, which lasted until 1818 and effectively ended Mughal rule.
+
+**Spanish Empire: the Pueblo Revolt (1680).** In present-day New Mexico, the **Pueblo and Apache** peoples rose against colonizers who were forcing religious conversion. They killed about 400 Spaniards, drove the rest out and destroyed churches. Spain reconquered the area in **1692**. The page 249 source (historian Robert Torrez) adds three points:
+- There were earlier Pueblo revolts, starting with the Acoma Revolt of 1599.
+- Leaders such as Popay tried to wipe out every sign of Christianity.
+- Spanish tools, sheep, cattle and fruit trees stayed part of Pueblo life anyway.
+
+**British Empire and England**
+- **Jamaica.** England took Jamaica from Spain in 1655.
+- **Maroon wars** (1728-1740 and 1795-1796). Maroons were Africans who escaped slavery and formed independent settlements. **Queen Nanny**, who had escaped slavery herself, united the maroons and is now a Jamaican national hero.
+- **Gloucester County Rebellion** (Virginia, 1663). The first recorded slave revolt in what is now the US. Enslaved Africans and white indentured servants plotted together to demand freedom from the governor, but they were discovered, ambushed and arrested. Slave revolts were most common where enslaved Africans outnumbered free Europeans.
+- **Metacom's War** (King Philip's War, 1675-1678). It began partly because English colonists cheated Native Americans and kept pushing for their land, and it was the last major Native attempt to drive the English out of New England. Twelve towns were destroyed. The **Mohegan** and **Pequot** sided with the English, and the war ended with the **Wampanoag** under English control.
+- **Glorious Revolution** (1688). **James II** (king from 1685) was Catholic and angered Protestants. Nobles invited **William of Orange** (James's nephew and son-in-law) to invade; he landed in 1688 and James fled to France. In 1689 William and **Mary II** (James's daughter) began a joint Protestant rule. It was also called the Bloodless Revolution: it strengthened **Parliament**, which then barred Catholics from the throne.
+
+**Key terms:** Ndongo, Matamba, Black Sea, steppe, Maratha Empire, mirs, Ana Nzinga, Yemelyan Pugachev, Queen Nanny, James II, William of Orange, Mary II, Mohegan, Pequot, Wampanoag, Fronde, Metacom's War, Pugachev Rebellion, Pueblo Revolt, Maroon wars, Gloucester County Rebellion, Glorious Revolution.
+
+**How to compare revolts (the trap you hit twice):** before picking a "most similar" answer, check three things:
+- **Who** rebelled: Indigenous people, the enslaved, peasants and Cossacks, nobles, or Parliament.
+- **Against whom**: their own ruler, or colonizers.
+- **Where**: at home, or in a colony.
+
+Pueblo Revolt matches Metacom's War: Indigenous people against European colonists. Pugachev matches other Cossack and peasant revolts against the tsar. The Fronde matches other noble resistance to a king.
+
+## 4.7 Changing Social Hierarchies (pp. 251-260)
+
+**Big question:** How were social categories, roles and practices kept or changed from 1450 to 1750?
+
+**Overview**
+- **Jews.** Expelled from England (1290), France (1394) and Spain (1492, by Ferdinand and Isabella). The Ottoman Empire became a safe haven.
+- **Classes.** Royalty, nobles, landowners, scholars and soldiers competed for power. Merchants and artisans began to form a middle class in some places, and peasants, serfs, the poor and the enslaved struggled to survive.
+- **Discrimination.** States discriminated by religion, ethnicity or class. Example: **Huguenots** (French Protestants in Catholic France) were persecuted and many fled.
+- **Elites.** States backed elite classes such as Russia's boyars and Europe's nobles, who both supported and challenged rulers.
+
+**Gunpowder empires.** The Ottomans (Turkey), Safavids (Iran) and Mughals (India) were called gunpowder empires because they won with guns and cannons. In all three, the military elite and absolute rulers were in tension.
+
+**Ottoman society**
+- **Officials.** A warrior aristocracy competed for government posts with the **ulama** (scholars of Islamic law). The **Janissaries** gained power and eventually tried coups against sultans. As sultans grew weaker, **viziers** (top advisors) gained influence.
+- **Timar.** A grant of land or tax revenue from the sultan to reward soldiers and keep them loyal.
+- **Religious minorities.** The Ottomans tolerated Jews and Christians. After Spain expelled its Jews in 1492, the book says **Sultan Mehmed II** invited them to Istanbul. Jews became court doctors, diplomats and writers, and may have brought the printing press. Limits: minorities lived in set areas of cities, paid the **jizya** (a tax on non-Muslims) and could not hold top positions.
+- **Women.** Wives and concubines promoted their own sons as heirs ("harem politics"). The **harem** was where a powerful man's wives and concubines lived. **Roxelana** was captured from Eastern Europe by Crimean raiders, enslaved, converted to Islam and entered the harem of **Suleiman the Magnificent**. Suleiman married her, which was very unusual, and she paid for major public works. When her son became sultan, viziers complained of a "sultanate of the women". Her rise shows that changing class was possible, though rare.
+- **Other classes.** Merchants and artisans formed a small middle class. Peasants were poor because they paid tribute to support the army. The enslaved, mostly prisoners of war from Central and Eastern Europe and Ukraine, were at the bottom.
+- **Barbary pirates** sailed from North Africa's Barbary Coast (named for the Berbers). They captured Europeans in the Mediterranean and sold them to the sultan and officials. Some people were **impressed** (forced into service), such as enslaved galley rowers; about a million between the 1500s and 1800s.
+
+**Mughal toleration.** The Mughal Empire began in 1526. **Akbar the Great** (ruled 1556-1605) was tolerant of all religions, to hold his huge, divided empire together:
+- He ended the jizya.
+- He gave land and money to Hindus and Muslims.
+- He funded a Catholic church and supported Sikhism.
+
+A Muslim critic, Badauni, disapproved of Akbar's openness to other faiths.
+
+**Qing China**
+- **Who ruled.** The Qing ruled from **1644 to 1912**. The **Manchu**, from Manchuria, ruled over a Han Chinese majority. Like the Mongols, they were ethnically different from their subjects, but they were less tolerant and made their own culture dominant.
+- **Continuity.** Manchus held the top posts, but the Qing kept the civil service exams and bureaucracy and hired Han Chinese to work beside them. Over time some, not all, Chinese accepted them as legitimate.
+- **The queue.** All men had to wear the Manchu braided pigtail, called the **queue**, as a sign of loyalty and humiliation. It went against Confucian values, and refusing could mean execution.
+- **Massacres.** The Qing used Han Chinese defectors to massacre Han who refused to assimilate. General **Li Chengdong** ordered three massacres in Jiading in one month. **Liu Liangzuo** killed the whole population of Jiangyin, about 74,000-100,000 people.
+
+**European hierarchies**
+- **The top.** Royalty, then the **nobility**: a small group of landowners with legal privileges who owned most of the land and passed it down by inheritance.
+- **Nobles gaining.** In the Netherlands and England, nobles took part in government. English landowners controlled Parliament but had to deal with radical religious groups and a growing middle class.
+- **Nobles losing.** Nobles struggled against royalty, the middle class of merchants and skilled workers, the clergy and common people. The failed French uprising of the mid-1600s (the Fronde) convinced **Louis XIV** to keep power from the nobles. Thomas More criticized nobles for idleness.
+- **Royal power wins.** Gunpowder and cannons let kings knock down nobles' castles and take their land. Louis XIV said "I am the state"; Frederick of Prussia called himself "the first servant of the state".
+
+**Jews in Europe.** From the 1600s Jews gained a bigger role. Those who traced their roots to Spain ("Sepharad" in Hebrew) are **Sephardic Jews**; those from central and eastern Europe are **Ashkenazi Jews** (from the Hebrew word for Germany). The scientific revolution and the Enlightenment reduced prejudice somewhat. Jews became important in banking and trade, and the Netherlands was especially tolerant.
+
+**Russia's classes**
+- **Hierarchy.** Russia continued the hierarchy of Kievan Rus: **boyars** (noble landowners) at the top, then merchants, then peasants, who sank into debt and became **serfs**. Serfs got a plot of land and protection but were tied to the land and sold with it.
+- **Ivan IV ("the Terrible").** The boyars of Novgorod opposed his expansion. After he defeated Novgorod, he took his boyar enemies' lands and forced them and their families to move to Moscow, where he could watch them.
+
+**The Americas: race-based hierarchy.** European settlers, enslaved Africans and conquered Indigenous peoples produced a new hierarchy based on race and ancestry. Skin color signaled power and status, and in the Spanish and Portuguese empires it was formal law. The **casta system**, from top to bottom:
+1. **Peninsulares.** Born in Spain or Portugal (the Iberian Peninsula).
+2. **Criollos.** European ancestry, born in the Americas.
+3. **Castas** (mixed ancestry): **mestizos** (European and Indigenous), then **mulattos** (European and African), then **zambos** (Indigenous and African).
+4. Indigenous peoples and enslaved Africans at the bottom.
+
+Your rank was set at baptism, and the only way up was intermarriage. The lowest groups paid the highest taxes and tribute. Spain commissioned **casta paintings** to show the groups, such as Ignacio María Barreda's *The Mexican Castes* (1777).
+
+**Key terms:** Mehmed II, Akbar the Great, Roxelana, Qing Dynasty, Manchu, Li Chengdong, Liu Liangzuo, Louis XIV, Ivan IV, timar, harem, boyar, nobility, serf, peninsulares, criollo, castas, mestizos, mulattos, zambos, Barbary pirates, impressed, queues, Sephardic Jew, Ashkenazi Jew.
+
+## 4.8 Continuity and Change, c. 1450 to c. 1750 (pp. 261-264)
+
+**Big question:** How did economic developments change social structures over time?
+
+**By 1750** most of the world was tied together economically, politically and culturally:
+- Western European maritime empires spread across the Indian Ocean and the Americas.
+- Religions spread and took new, syncretic forms.
+- Coercive labor continued, and new forms appeared to extract resources and wealth for Western Europe.
+
+**Biggest change.** The Western Hemisphere joined the global trade network. Europeans wanted a sea route to Asia and borrowed or developed the technology to get there: astronomical charts, the astrolabe, the magnetic compass, the lateen sail, and the carrack, caravel and fluyt.
+
+**The Atlantic System.** The Columbian Exchange created the Atlantic System, a trade network linking Western Europe, West Africa and the Americas. It moved goods and people, changed which foods grew where, spread deadly diseases, forced massive migrations, and created new social structures and syncretic religions.
+
+**Economic changes**
+- **Who led.** Maritime empires led by the Portuguese, then the Dutch and English, set up ports along the coasts of Africa and the Indian Ocean. They competed and fought with existing merchants and came to dominate global trade at the expense of Arab, Indian and Chinese merchants. Europeans profited by carrying goods between regions.
+- **Colonies in the Americas.** Spain, then Portugal, England, France and the Netherlands founded colonies. Silver from Spain's colonies tied Europe into the global economy, because China wanted silver; some experts think the silver in the world economy tripled in the 1500s.
+- **Mercantilism gave way to capitalism.** Rulers set mercantilist policies for a steady income, but over time capitalism became the main system. Investors formed **joint-stock companies, also called chartered companies**, to share risks and rewards.
+
+**Effects of the new global economy**
+- **Good.** Wealth flowing into Europe expanded the middle class and built up the capital that would later fund the Industrial Revolution.
+- **Bad.** Floods of gold and silver into Spain and China caused **inflation**.
+- **Continuity.** Regional markets in Europe, Africa and Asia kept prospering. Merchants and governments paid for art, and rulers sponsored art and architecture to legitimize their rule. (Rembrandt's 1662 painting of Dutch cloth officials checking a Persian carpet shows global trade.)
+
+**Demand for labor intensifies**
+- **Africa.** The Atlantic slave trade took millions of African men to plantations growing sugar, cotton and tobacco. It created gender imbalances, and Africa's population fell, then recovered as new crops such as manioc spread.
+- **Continuity.** Old forced labor such as **serfdom** continued in Afro-Eurasia.
+- **Change.** New coerced labor grew up in the Americas: chattel slavery, indentured servitude (many European settlers came this way), and the encomienda, hacienda and adapted Inca mit'a in Spanish colonies.
+
+**New social structures.** In the Americas, society became a rigid hierarchy based on race and ethnicity. White Europeans and people of European descent held most of the wealth and power, and a new group of people of mixed European and African heritage appeared. These tensions eventually led to revolutions (Unit 5).
+
+## Unit 4 Review (pp. 265-272)
+
+**Historical perspectives: how harsh were the Spanish? (page 265)**
+- **Las Casas** (1552) described Spanish greed and cruelty, and historians have argued about his accuracy ever since.
+- **The Black Legend.** The Spanish historian Julián Juderías (1914) used this name for the belief that Spanish rule was uniquely evil. He argued that jealous rival Europeans were happy to believe the worst and ignored Spain's achievements.
+- **Religion.** Protestant historians, for example in the 19th-century US, readily accepted the Black Legend because of anti-Catholic feeling.
+- **The White Legend.** Spanish historians of the early 1900s defended Spanish colonization; critics called their view this.
+- **Lewis Hanke** (an American historian) said Las Casas was one of many Spanish reformers, and that Spain's empire was a real attempt to apply Christian rules to how peoples treated each other. Critics replied that Hanke exaggerated the reformers' influence and that what actually happened was extremely harsh.
+- **Global view today.** Historians compare all the empires and find brutality everywhere. Whether Spain was worse than other Europeans is hard to say.
+
+**Essay practice in the book**
+- **LEQs:**
+  1. Trans-Atlantic trade spreading technology and changing trade.
+  2. Strong governments, mercantilism and the slave trade in exploration (continuity and change in economic and labor systems).
+  3. Continuity and change in slavery, since the Columbian Exchange brought riches to Europe and misery to the Americas and Africa.
+  4. Conversion, syncretism and religious conflict: similar or different effects.
+- **DBQ (page 268): how far did states manage to consolidate and expand power, 1450-1750?** Its documents:
+  1. Toyotomi Hideyoshi's sword-hunt edict (1588)
+  2. A Spanish general's letter to the English privateer Henry Morgan (1669)
+  3. The Twelve Articles of the Swabian Peasants (German Peasants' War, 1525)
+  4. A Portuguese drawing of the defeat of Seydi Ali's Ottoman fleet (1544)
+  5. Schiller on the Thirty Years' War (1618-1648)
+  6. A painting of Moscow's Salt Riot of 1648 against Tsar Alexei's salt tax
+  7. Busbecq's letters on Suleiman the Magnificent's war with the Safavid shah
+
+## Where the book differs from most historians (and from AP in May)
+
+| The book says | What historians and the College Board say | What to write |
+| --- | --- | --- |
+| Sultan Mehmed II invited Spain's Jews to Istanbul after 1492 | Mehmed II died in 1481. It was his son **Bayezid II** who welcomed them | Thursday: the book's version. May: Bayezid II |
+| Pugachev Rebellion, 1774, is a 4.6 example | It's after 1750; the College Board says only "Cossack revolts" | Thursday: Pugachev is fine. May: use an in-period example (Fronde, Pueblo Revolt, Maratha wars, Metacom's War, Nzinga) |
+| Tokugawa Shogunate begins 1600 | Battle of Sekigahara 1600; shogunate founded 1603 | Either is safe if you write "around 1600" |
+| The DBQ labels Hideyoshi "the Tokugawa Shogun" | Hideyoshi was never shogun; Tokugawa Ieyasu came after him | Call him Toyotomi Hideyoshi, ruler who unified Japan |
+| Prince Henry "the first European monarch" to sponsor voyages | He was a prince, not a monarch | Call him Prince Henry |
+| Magellan died in the Philippines in 1522 | He died in April 1521 (the voyage ended in 1522) | Not likely to be tested |
+| Potosí is "in modern-day Peru" | Potosí is in modern Bolivia (then part of Spanish Peru) | "Potosí, in the Andes" |
+| Moroccan victory over Songhai "1590, near Gao" | Battle of Tondibi, 1591 | "Late 1500s" |
+
+Also outside 1450-1750 but in the book: the Seven Years' War (1763), the 1795-1796 Maroon war and the Maratha Empire lasting to 1818. Fine as background; for a May essay, keep your main examples inside the period.
